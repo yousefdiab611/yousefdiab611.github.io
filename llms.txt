@@ -1,0 +1,45 @@
+# Yousef Gaber Diab
+
+> Official profile of Yousef Gaber Diab, also known as Yousef Diab, Yousef G. Diab, يوسف جابر دياب, and يوسف دياب. Senior WordPress and WooCommerce Developer from Egypt, founder of DevEra Innovations, and remote collaborator worldwide.
+
+Canonical profile: https://yousefdiab611.github.io/
+
+## Professional identity
+
+- Full name: Yousef Gaber Diab
+- Primary role: Senior WordPress & WooCommerce Developer
+- Organization: Founder of DevEra Innovations
+- Location: Tanta, Egypt
+- Experience: 63+ WordPress projects across Egypt and the Gulf
+- CV: https://yousefdiab611.github.io/Yousef_Gaber_Diab_CV.pdf
+
+## Expertise
+
+WordPress, WooCommerce, custom themes, custom plugins, PHP, MySQL, JavaScript, REST APIs, payment and SMS integrations, checkout customization, e-commerce optimization, technical SEO, website performance, hosting, migrations, Linux, AWS, Docker, Terraform, and CI/CD.
+
+## Experience
+
+- Senior WordPress & WooCommerce Developer, Independent Projects, October 2022–present.
+- DevOps Engineer Trainee, Digital Egypt Pioneers Initiative, April–October 2024.
+- Content Creator & Digital Designer, Digital Media Projects, February 2021–present.
+- IT Support Engineer, Ideaspace, May–August 2023.
+
+## Selected work
+
+- Earthy: https://earthyeg.com/
+- Coffee Town: https://coffeetown.store/
+- Arzent Cosmetics: https://arzent-cosmetics.com/
+- Portfolio and additional projects: https://yousefdiab611.github.io/#projects
+
+## Verified public profiles
+
+- GitHub: https://github.com/yousefdiab611
+- LinkedIn: https://www.linkedin.com/in/yousef-diab-5a65431b0/
+- Behance: https://www.behance.net/godiab
+- X: https://x.com/_Diab1
+- Instagram: https://www.instagram.com/yousef.g.diab/
+
+## Contact
+
+- Project inquiries: https://yousefdiab611.github.io/#contact
+- Email: dev.daibb@gmail.com
