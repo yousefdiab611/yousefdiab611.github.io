@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/assets/fonts/bricolage-grotesque-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/assets/fonts/manrope-latin.woff2") format("woff2");
+}
+
 :root {
   color-scheme: light;
   --bg: #f5f6f2;
@@ -899,6 +915,7 @@ textarea:focus-visible {
   }
 
   .section-heading {
+    grid-template-columns: minmax(0, 1fr);
     gap: 16px;
   }
 

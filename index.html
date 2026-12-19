@@ -115,9 +115,9 @@
     }
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/hero-portrait.webp" as="image" type="image/webp" fetchpriority="high" />
     <script type="module" crossorigin src="/assets/index-OTOHgw-y.js"></script>
     <script defer src="/assets/site-navigation.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DYZjIngv.css" />
@@ -129,7 +129,7 @@
       .profile-fallback header img { width: 110px; height: 60px; object-fit: contain; }
       .profile-fallback nav { display: flex; flex-wrap: wrap; gap: 20px; color: var(--muted); }
       .profile-fallback .pf-hero { display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 56px; padding: 64px 0; }
-      .profile-fallback h1 { margin: 0; font: 400 clamp(4rem, 10vw, 8rem)/.9 Anton, sans-serif; text-transform: uppercase; }
+      .profile-fallback h1 { margin: 0; font: 650 clamp(4rem, 10vw, 8rem)/.9 "Bricolage Grotesque", sans-serif; letter-spacing: -0.06em; text-transform: none; }
       .profile-fallback h1 span { display: block; color: var(--green); }
       .profile-fallback h2 { margin: 0 0 18px; font-size: clamp(1.8rem, 4vw, 3rem); }
       .profile-fallback h3 { margin-bottom: 8px; }
@@ -172,7 +172,7 @@
               <p>Also known as Yousef G. Diab and يوسف دياب. Based in Tanta, Egypt; working remotely worldwide.</p>
               <p><a href="/Yousef_Gaber_Diab_CV.pdf">Download Yousef Diab's CV</a></p>
             </div>
-            <img class="pf-portrait" src="/assets/hero-portrait.png" alt="Yousef Gaber Diab, Senior WordPress and WooCommerce Developer" width="747" height="1024" />
+            <img class="pf-portrait" src="/assets/hero-portrait.webp" alt="Yousef Gaber Diab, Senior WordPress and WooCommerce Developer" width="747" height="1024" fetchpriority="high" decoding="async" />
           </section>
 
           <section id="about" aria-labelledby="about-title">
