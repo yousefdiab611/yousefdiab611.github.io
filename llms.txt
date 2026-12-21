@@ -1,24 +1,28 @@
 # Yousef Gaber Diab
 
-> Official profile of Yousef Gaber Diab, also known as Yousef Diab, Yousef G. Diab, يوسف جابر دياب, and يوسف دياب. Senior WordPress and WooCommerce Developer from Egypt, founder of DevEra Innovations, and remote collaborator worldwide.
+> Official profile of Yousef Gaber Diab, also known as Yousef Diab, Yousef G. Diab, يوسف جابر دياب, and يوسف دياب. Senior IT Team Lead at Dokkan Agency and founder of DevEra Innovations. Works across WordPress, WooCommerce, DevOps and servers, Flutter, full-stack development, data analysis, UI/UX, media production, e-commerce optimization, SEO, and store launches.
 
 Canonical profile: https://yousefdiab611.github.io/
 
 ## Professional identity
 
 - Full name: Yousef Gaber Diab
-- Primary role: Senior WordPress & WooCommerce Developer
-- Organization: Founder of DevEra Innovations
+- Primary role: Senior IT Team Lead
+- Current employer: Dokkan Agency — https://dokkan.agency/
+- Founder of: DevEra Innovations
 - Location: Tanta, Egypt
 - Experience: 63+ WordPress projects across Egypt and the Gulf
 - CV: https://yousefdiab611.github.io/Yousef_Gaber_Diab_CV.pdf
 
 ## Expertise
 
-WordPress, WooCommerce, custom themes, custom plugins, PHP, MySQL, JavaScript, REST APIs, payment and SMS integrations, checkout customization, e-commerce optimization, technical SEO, website performance, hosting, migrations, Linux, AWS, Docker, Terraform, and CI/CD.
+IT leadership, WordPress, WooCommerce, custom themes, custom plugins, PHP, PHP-FPM, MySQL, database performance, JavaScript, Flutter, full-stack development, data analysis, UI/UX design, media production, REST APIs, payment and SMS integrations, e-commerce requirements analysis, checkout customization, store optimization, e-commerce store launches, technical SEO, website performance, hosting, migrations, WP-CLI, Linux, AWS, Docker, Terraform, and CI/CD.
+
+Recent public technical topics on X include safe WordPress migrations with WP-CLI dry runs, PHP-FPM request slow logs, and MySQL connection analysis. X profile: https://x.com/_Diab1
 
 ## Experience
 
+- Senior IT Team Lead, Dokkan Agency, current role. Covers WordPress and WooCommerce, DevOps and servers, Flutter and full-stack development, data analysis, UI/UX, media production, e-commerce requirements, SEO, store optimization, and launches.
 - Senior WordPress & WooCommerce Developer, Independent Projects, October 2022–present.
 - DevOps Engineer Trainee, Digital Egypt Pioneers Initiative, April–October 2024.
 - Content Creator & Digital Designer, Digital Media Projects, February 2021–present.
@@ -43,3 +47,5 @@ WordPress, WooCommerce, custom themes, custom plugins, PHP, MySQL, JavaScript, R
 
 - Project inquiries: https://yousefdiab611.github.io/#contact
 - Email: dev.daibb@gmail.com
+- Phone: 01550012814
+- International phone: +201550012814
