@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yousefdiab611.github.io/</loc>
     <lastmod>2026-12-21</lastmod>
@@ -8,6 +8,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yousefdiab611.github.io/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://yousefdiab611.github.io/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yousefdiab611.github.io/" />
+    <image:image>
+      <image:loc>https://yousefdiab611.github.io/assets/hero-portrait.png</image:loc>
+      <image:title>Yousef Gaber Diab — Senior IT Team Lead and WordPress Developer</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://yousefdiab611.github.io/ar/</loc>
@@ -17,5 +21,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://yousefdiab611.github.io/" />
     <xhtml:link rel="alternate" hreflang="ar" href="https://yousefdiab611.github.io/ar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yousefdiab611.github.io/" />
+    <image:image>
+      <image:loc>https://yousefdiab611.github.io/assets/hero-portrait.png</image:loc>
+      <image:title>يوسف جابر دياب — مطور ووردبريس ومتاجر إلكترونية</image:title>
+    </image:image>
   </url>
 </urlset>

@@ -16,6 +16,7 @@ Arabic profile: https://yousefdiab611.github.io/ar/
 - Languages: Arabic and English
 - Experience: 63+ WordPress projects across Egypt and the Gulf
 - CV: https://yousefdiab611.github.io/Yousef_Gaber_Diab_CV.pdf
+- Official profile portrait: https://yousefdiab611.github.io/assets/hero-portrait.png
 
 ## Current company: Dokkan Agency
 
