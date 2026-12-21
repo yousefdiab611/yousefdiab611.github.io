@@ -1,17 +1,21 @@
 const menuIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>';
 const closeIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>';
+const isArabic = document.documentElement.lang === "ar";
+const navigationLabels = isArabic
+  ? { open: "فتح قائمة التنقل", close: "إغلاق قائمة التنقل" }
+  : { open: "Open navigation menu", close: "Close navigation menu" };
 
 function closeNavigation(navigation, menuButton) {
   navigation.classList.remove("is-open");
   menuButton.setAttribute("aria-expanded", "false");
-  menuButton.setAttribute("aria-label", "Open navigation menu");
+  menuButton.setAttribute("aria-label", navigationLabels.open);
   menuButton.innerHTML = menuIcon;
 }
 
 function openNavigation(navigation, menuButton) {
   navigation.classList.add("is-open");
   menuButton.setAttribute("aria-expanded", "true");
-  menuButton.setAttribute("aria-label", "Close navigation menu");
+  menuButton.setAttribute("aria-label", navigationLabels.close);
   menuButton.innerHTML = closeIcon;
 }
 
@@ -19,7 +23,7 @@ function createMenuButton() {
   const menuButton = document.createElement("button");
   menuButton.className = "menu-toggle";
   menuButton.type = "button";
-  menuButton.setAttribute("aria-label", "Open navigation menu");
+  menuButton.setAttribute("aria-label", navigationLabels.open);
   menuButton.setAttribute("aria-expanded", "false");
   menuButton.setAttribute("aria-controls", "primary-navigation");
   menuButton.innerHTML = menuIcon;
@@ -56,6 +60,15 @@ function setupMobileMenu(header, navigation) {
   });
 }
 
+function setupLanguageLink(navigation) {
+  const languageLink = document.createElement("a");
+  languageLink.className = "language-link";
+  languageLink.href = isArabic ? "/" : "/ar/";
+  languageLink.lang = isArabic ? "en" : "ar";
+  languageLink.textContent = isArabic ? "English" : "العربية";
+  navigation.append(languageLink);
+}
+
 function setupActiveNavigation(navigation) {
   const navigationLinks = Array.from(navigation.querySelectorAll('a[href^="#"]'));
   const observedSections = navigationLinks
@@ -84,7 +97,7 @@ function setupAccessibility() {
   const skipLink = document.createElement("a");
   skipLink.className = "skip-link";
   skipLink.href = "#home";
-  skipLink.textContent = "Skip to content";
+  skipLink.textContent = isArabic ? "انتقل إلى المحتوى" : "Skip to content";
   document.body.prepend(skipLink);
 
   const projectSearch = document.querySelector(".project-search input");
@@ -99,6 +112,7 @@ function enhanceRenderedPortfolio() {
   if (!header || !navigation) return false;
 
   setupMobileMenu(header, navigation);
+  setupLanguageLink(navigation);
   setupActiveNavigation(navigation);
   setupAccessibility();
   return true;

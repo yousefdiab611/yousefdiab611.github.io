@@ -1,8 +1,9 @@
 # Yousef Gaber Diab
 
-> Official profile of Yousef Gaber Diab, also known as Yousef Diab, Yousef G. Diab, يوسف جابر دياب, and يوسف دياب. Senior IT Team Lead at Dokkan Agency and founder of DevEra Innovations. Works across WordPress, WooCommerce, DevOps and servers, Flutter, full-stack development, data analysis, UI/UX, media production, e-commerce optimization, SEO, and store launches.
+> Official profile of Yousef Gaber Diab, also known as Yousef Diab, Yousef G. Diab, يوسف جابر دياب, and يوسف دياب. Senior IT Team Lead at Dokkan Agency and founder of DevEra Innovations. Senior WordPress and WooCommerce Developer, Shopify and e-commerce specialist, DevOps practitioner, and AI automation builder based in Tanta, Egypt, with experience in Flutter, full-stack development, data analysis, UI/UX, media production, SEO, and store launches.
 
 Canonical profile: https://yousefdiab611.github.io/
+Arabic profile: https://yousefdiab611.github.io/ar/
 
 ## Professional identity
 
@@ -10,13 +11,15 @@ Canonical profile: https://yousefdiab611.github.io/
 - Primary role: Senior IT Team Lead
 - Current employer: Dokkan Agency — https://dokkan.agency/
 - Founder of: DevEra Innovations
-- Location: Tanta, Egypt
+- Location: Tanta, Gharbia, Egypt
+- Education: Borg El Arab University
+- Languages: Arabic and English
 - Experience: 63+ WordPress projects across Egypt and the Gulf
 - CV: https://yousefdiab611.github.io/Yousef_Gaber_Diab_CV.pdf
 
 ## Expertise
 
-IT leadership, WordPress, WooCommerce, custom themes, custom plugins, PHP, PHP-FPM, MySQL, database performance, JavaScript, Flutter, full-stack development, data analysis, UI/UX design, media production, REST APIs, payment and SMS integrations, e-commerce requirements analysis, checkout customization, store optimization, e-commerce store launches, technical SEO, website performance, hosting, migrations, WP-CLI, Linux, AWS, Docker, Terraform, and CI/CD.
+IT leadership, WordPress, WooCommerce, custom themes and plugins, Shopify, e-commerce development and requirements analysis, CRO, store optimization and launches, technical SEO, PHP, PHP-FPM, JavaScript, C#, Python, MySQL, database performance, Flutter, full-stack development, data analysis, UI/UX design, media production, REST APIs, payment and SMS integrations, AI agents, workflow automation, website performance, hosting, WordPress migrations, WP-CLI, Linux, AWS, Docker, DevOps, Terraform, and CI/CD.
 
 Recent public technical topics on X include safe WordPress migrations with WP-CLI dry runs, PHP-FPM request slow logs, and MySQL connection analysis. X profile: https://x.com/_Diab1
 
@@ -35,13 +38,15 @@ Recent public technical topics on X include safe WordPress migrations with WP-CL
 - Arzent Cosmetics: https://arzent-cosmetics.com/
 - Portfolio and additional projects: https://yousefdiab611.github.io/#projects
 
-## Verified public profiles
+## Public profiles
 
 - GitHub: https://github.com/yousefdiab611
 - LinkedIn: https://www.linkedin.com/in/yousef-diab-5a65431b0/
+- LinkedIn: https://www.linkedin.com/in/debooo/
 - Behance: https://www.behance.net/godiab
 - X: https://x.com/_Diab1
 - Instagram: https://www.instagram.com/yousef.g.diab/
+- Facebook: https://www.facebook.com/yusef.Diap/
 
 ## Contact
 

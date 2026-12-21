@@ -1,0 +1,150 @@
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-arabic-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-arabic-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/ibm-plex-sans-arabic-700.woff2") format("woff2");
+}
+
+body,
+.arabic-page h1,
+.arabic-page h2,
+.arabic-page h3,
+.arabic-page button,
+.arabic-page input,
+.arabic-page select,
+.arabic-page textarea {
+  font-family: "IBM Plex Sans Arabic", "Manrope", sans-serif;
+}
+
+.arabic-page {
+  letter-spacing: 0;
+}
+
+.arabic-page .hero-copy h1,
+.arabic-page .section-heading h2,
+.arabic-page .section-heading.compact h2,
+.arabic-page .contact-section h2 {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  letter-spacing: -0.035em;
+  text-transform: none;
+}
+
+.arabic-page .hero-copy h1 {
+  font-size: clamp(4.6rem, 8.8vw, 8.8rem);
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+.arabic-page .section-heading h2,
+.arabic-page .section-heading.compact h2 {
+  font-size: clamp(2.5rem, 4.2vw, 4.4rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.arabic-page .eyebrow,
+.arabic-page .role,
+.arabic-page .section-heading p,
+.arabic-page .section-bar p,
+.arabic-page .stat-strip span,
+.arabic-page .project-meta,
+.arabic-page .results-line {
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.arabic-page .eyebrow {
+  font-size: 0.9rem;
+}
+
+.arabic-page .role {
+  line-height: 1.8;
+}
+
+.arabic-page .stat-strip strong {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.arabic-page .summary,
+.arabic-page .section-intro,
+.arabic-page .solution-card > p,
+.arabic-page .project-card p {
+  line-height: 1.9;
+}
+
+.arabic-page .hero-actions,
+.arabic-page .tag-row {
+  direction: rtl;
+}
+
+.arabic-page .availability,
+.arabic-page .orbit {
+  display: none;
+}
+
+.arabic-page .portrait-panel pre {
+  text-align: left;
+}
+
+.arabic-page .contact-section h2 {
+  font-size: clamp(3.3rem, 6vw, 6rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.arabic-page .contact-section h2::after {
+  content: "";
+}
+
+.arabic-page .contact-links,
+.arabic-page .contact-links a,
+.arabic-page .contact-links span {
+  direction: rtl;
+}
+
+.arabic-page .contact-form {
+  direction: rtl;
+}
+
+.arabic-page .site-footer {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+@media (max-width: 760px) {
+  .arabic-page .hero-copy h1 {
+    font-size: clamp(4rem, 16vw, 6.8rem);
+  }
+
+  .arabic-page .section-heading h2,
+  .arabic-page .section-heading.compact h2 {
+    font-size: clamp(2.2rem, 10vw, 3.4rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .arabic-page .hero-copy h1 {
+    font-size: clamp(3.8rem, 17vw, 5.8rem);
+  }
+
+  .arabic-page .contact-section h2 {
+    font-size: clamp(2.8rem, 13vw, 4rem);
+  }
+}
