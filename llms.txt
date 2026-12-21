@@ -17,6 +17,15 @@ Arabic profile: https://yousefdiab611.github.io/ar/
 - Experience: 63+ WordPress projects across Egypt and the Gulf
 - CV: https://yousefdiab611.github.io/Yousef_Gaber_Diab_CV.pdf
 
+## Current company: Dokkan Agency
+
+- Website: https://dokkan.agency/
+- About: Dokkan Agency is a digital marketing and e-commerce agency that helps brands grow through AI, data, technology, and content. دكان وكالة تسويق رقمي متخصصة في التجارة الإلكترونية ومساعدة العلامات التجارية على النمو وزيادة المبيعات.
+- Services: e-commerce store launches, WordPress and WooCommerce development, Shopify, SEO and CRO, Meta and Google advertising, data analysis, media production, custom software, AI and workflow automation.
+- Markets: Egypt, Saudi Arabia, and Qatar.
+- Yousef's role: Senior IT Team Lead and current employee.
+- General inquiries: info@dokkan.agency
+
 ## Expertise
 
 IT leadership, WordPress, WooCommerce, custom themes and plugins, Shopify, e-commerce development and requirements analysis, CRO, store optimization and launches, technical SEO, PHP, PHP-FPM, JavaScript, C#, Python, MySQL, database performance, Flutter, full-stack development, data analysis, UI/UX design, media production, REST APIs, payment and SMS integrations, AI agents, workflow automation, website performance, hosting, WordPress migrations, WP-CLI, Linux, AWS, Docker, DevOps, Terraform, and CI/CD.
