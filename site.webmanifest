@@ -1,0 +1,21 @@
+{
+  "name": "Yousef Gaber Diab",
+  "short_name": "Yousef Diab",
+  "description": "WordPress, WooCommerce, DevOps, and e-commerce portfolio of Yousef Gaber Diab.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f2",
+  "theme_color": "#f5f6f2",
+  "icons": [
+    {
+      "src": "/assets/brand/yousef-wordpress-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/yousef-wordpress-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

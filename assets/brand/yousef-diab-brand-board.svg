@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Yousef Diab personal brand system</title>
+  <desc id="desc">A compact brand board showing the logo, monogram, browser icon, colors, and typography.</desc>
+  <rect width="1600" height="1000" fill="#101813"/>
+  <rect x="40" y="40" width="980" height="570" rx="24" fill="#F5F6F2"/>
+  <text x="90" y="95" fill="#59665D" font-family="Manrope, sans-serif" font-size="18" letter-spacing="3">PERSONAL IDENTITY / 01</text>
+  <image href="yousef-diab-logo.png" x="110" y="205" width="780" height="192"/>
+  <text x="90" y="540" fill="#226C4D" font-family="Manrope, sans-serif" font-size="25" font-weight="600">BUILD. OPTIMIZE. SHIP.</text>
+
+  <rect x="1050" y="40" width="510" height="570" rx="24" fill="#D7EADC"/>
+  <text x="1100" y="95" fill="#59665D" font-family="Manrope, sans-serif" font-size="18" letter-spacing="3">MONOGRAM / 02</text>
+  <image href="yousef-diab-mark.svg" x="1155" y="165" width="300" height="300"/>
+  <text x="1150" y="540" fill="#183B2B" font-family="Manrope, sans-serif" font-size="22">Clear at every scale.</text>
+
+  <rect x="40" y="640" width="700" height="320" rx="24" fill="#F5F6F2"/>
+  <text x="90" y="700" fill="#59665D" font-family="Manrope, sans-serif" font-size="18" letter-spacing="3">BROWSER / 03</text>
+  <rect x="90" y="755" width="600" height="92" rx="16" fill="#FFFFFF" stroke="#D8DED7"/>
+  <circle cx="125" cy="790" r="7" fill="#D8DED7"/>
+  <circle cx="150" cy="790" r="7" fill="#D8DED7"/>
+  <image href="yousef-diab-mark.svg" x="185" y="770" width="58" height="58"/>
+  <text x="265" y="810" fill="#17221B" font-family="Manrope, sans-serif" font-size="25" font-weight="600">Yousef Diab</text>
+  <text x="90" y="910" fill="#59665D" font-family="Manrope, sans-serif" font-size="18">SVG · PNG · Apple touch icon</text>
+
+  <rect x="770" y="640" width="790" height="320" rx="24" fill="#183B2B"/>
+  <text x="820" y="700" fill="#B9D9C3" font-family="Manrope, sans-serif" font-size="18" letter-spacing="3">SYSTEM / 04</text>
+  <text x="820" y="790" fill="#F5F6F2" font-family="Manrope, sans-serif" font-size="58" font-weight="700">Yousef Diab</text>
+  <text x="820" y="835" fill="#D7EADC" font-family="Manrope, sans-serif" font-size="22">Engineering with product thinking.</text>
+  <rect x="820" y="885" width="150" height="34" rx="8" fill="#226C4D"/>
+  <rect x="985" y="885" width="150" height="34" rx="8" fill="#D7EADC"/>
+  <rect x="1150" y="885" width="150" height="34" rx="8" fill="#F5F6F2"/>
+  <rect x="1315" y="885" width="150" height="34" rx="8" fill="#17221B" stroke="#59665D"/>
+</svg>

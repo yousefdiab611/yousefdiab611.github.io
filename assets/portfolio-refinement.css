@@ -1073,3 +1073,27 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.brand {
+  width: 156px;
+}
+
+.brand img {
+  position: static;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: none;
+  transform: none;
+}
+
+.footer-brand {
+  width: 150px;
+}
+
+@media (max-width: 640px) {
+  .brand,
+  .footer-brand {
+    width: 132px;
+  }
+}
